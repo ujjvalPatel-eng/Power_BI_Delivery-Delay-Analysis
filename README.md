@@ -42,7 +42,7 @@ Mock_3/
 │   └── python_chart.png
 │
 ├── Power BI/
-│   ├── dashboard.png
+│   ├── dashboard.webp
 │   └── dashboard.pbix
 │
 ├── python/
@@ -258,12 +258,12 @@ The Power BI report is stored in the `Power BI` folder:
 ```text
 Mock_3/
 └── Power BI/
-    ├── dashboard.png
+    ├── dashboard.webp
     └── dashboard.pbix
 ```
 
 - **`dashboard.pbix`** — the editable Power BI report.
-- **`dashboard.png`** — a screenshot of the dashboard for quick preview and submission evidence.
+- **`dashboard.webp`** — a screenshot of the dashboard for quick preview and submission evidence.
 
 ### Data Sources
 
@@ -288,10 +288,12 @@ Delay days should be calculated as `MAX(actual_days - promised_days, 0)`. Confir
 
 ### Dashboard Screenshot
 
+![Delivery Delay Analysis Dashboard](Power%20BI/dashboard.webp)
+
 Save or replace the dashboard screenshot at:
 
 ```text
-Power BI/dashboard.png
+Power BI/dashboard.webp
 ```
 
 Make sure the screenshot shows the report clearly and reflects the same cleaned data used in the analysis. The `.pbix` file should remain in the folder so the report is editable; the PNG is only a visual preview.
@@ -341,7 +343,7 @@ Output/python_chart.png
 
 ### Step 4 — Open the Power BI report
 
-Open `Power BI/dashboard.pbix` in Power BI Desktop. If necessary, update the data-source paths to the CSV files inside `Mock_3/data/`, then refresh the report. The dashboard screenshot is stored at `Power BI/dashboard.png`.
+Open `Power BI/dashboard.pbix` in Power BI Desktop. If necessary, update the data-source paths to the CSV files inside `Mock_3/data/`, then refresh the report. The dashboard screenshot is stored at `Power BI/dashboard.webp`.
 
 ### Step 5 — Run the SQL setup
 
